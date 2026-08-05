@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=30&duration=3000&color=FFB6C1&center=true&vCenter=true&width=600&lines=Hello+World;I'm+Nadya+Cheril;" />
+  <img src="https://readme-typing-svg.herokuapp.com?size=30&duration=3000&color=FFB6C1&center=true&vCenter=true&width=600&lines=Hello+World;I'm+Nadya+Cherill;" />
 </h1>
 
 ---
@@ -35,8 +35,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/NODE.JS-339933?style=for-the-badge&logo=node.js"/>
   <img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/PRISMA%20ORM-2D3748?style=for-the-badge&logo=prisma"/>
-  <img src="https://img.shields.io/badge/PRISMA%20CLIENT-2D3748?style=for-the-badge&logo=prisma"/>
+  <img src="https://img.shields.io/badge/PRISMA-2D3748?style=for-the-badge&logo=prisma"/>
   <img src="https://img.shields.io/badge/MYSQL-4479A1?style=for-the-badge&logo=mysql"/>
   <img src="https://img.shields.io/badge/SQLITE-003B57?style=for-the-badge&logo=sqlite"/>
   <img src="https://img.shields.io/badge/SUPABASE-3ECF8E?style=for-the-badge&logo=supabase"/>
